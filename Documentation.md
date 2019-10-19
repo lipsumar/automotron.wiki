@@ -6,7 +6,7 @@ L'automotron est un éditeur visuel qui permet de créer des générateurs de te
 
 Le concept principal est de créer des phrases en reliant des blocs les uns aux autres. Voici un exemple très simple:
 
-<img width="825" alt="Capture d’écran 2019-10-19 à 18 00 45" src="https://user-images.githubusercontent.com/1191418/67148013-d2617b00-f29a-11e9-907d-1f7d6142a951.png">
+<p><img width="825" alt="Capture d’écran 2019-10-19 à 18 00 45" src="https://user-images.githubusercontent.com/1191418/67148013-d2617b00-f29a-11e9-907d-1f7d6142a951.png"></p>
 
 L'exemple ci-dessus est un générateur (ou graph). Lorsqu'il est exécuté dans l'automotron, il produit la phrase
 
@@ -16,13 +16,13 @@ Les blocs ci-dessus sont appelés des "conteneurs". Ils contiennent un mot ou un
 
 Sur les côtés des conteneurs se trouvent des "prises":
 
-<img width="635" alt="Capture d’écran 2019-10-19 à 18 11 34" src="https://user-images.githubusercontent.com/1191418/67148177-b7900600-f29c-11e9-8c41-e3d07f805871.png">
+<p><img width="635" alt="Capture d’écran 2019-10-19 à 18 11 34" src="https://user-images.githubusercontent.com/1191418/67148177-b7900600-f29c-11e9-8c41-e3d07f805871.png"></p>
 
 Les prises d'entrée (à gauche) et de sortie (à droite) servent à définir l'ordre des mots de la phrase. Tous les générateurs disposent d'un conteneur de départ (en vert) à partir duquel la phrase commence. Dans l'exemple ci-dessus, la phrase commence au mot "un clown", se poursuit avec "saute", etc... jusqu'au dernier conteneur. Un conteneur non connecté à un autre ne produira aucun texte.
 
 Il est possible de créer plusieurs connections à la sortie d'un conteneur, par exemple:
 
-<img width="839" alt="Capture d’écran 2019-10-19 à 18 23 36" src="https://user-images.githubusercontent.com/1191418/67148230-967be500-f29d-11e9-8a1b-2f5999ca05cd.png">
+<p><img width="839" alt="Capture d’écran 2019-10-19 à 18 23 36" src="https://user-images.githubusercontent.com/1191418/67148230-967be500-f29d-11e9-8a1b-2f5999ca05cd.png"></p>
 
 Ce générateur produira soit
 
@@ -34,13 +34,13 @@ Lorsqu'une prise de sortie est connectée à plusieurs autres conteneurs, le cho
 
 Pour faire varier la phrase, il est aussi possible d'utiliser des générateurs. Un générateur est un autre type de bloc, qui se connecte aux conteneurs par le dessus. Voici un exemple avec un générateur de type "list":
 
-<img width="912" alt="Capture d’écran 2019-10-19 à 18 35 07" src="https://user-images.githubusercontent.com/1191418/67148360-32f2b700-f29f-11e9-944a-7339e4a7afa4.png">
+<p><img width="912" alt="Capture d’écran 2019-10-19 à 18 35 07" src="https://user-images.githubusercontent.com/1191418/67148360-32f2b700-f29f-11e9-944a-7339e4a7afa4.png"></p>
 
 Lorsqu'un conteneur est connecté à un générateur, il ne dispose plus de contenu car ce contenu sera alimenté par le générateur. Le générateur "list" produira un mot au hasard dans la liste.
 
 Un générateur peut alimenter plusieurs conteneurs:
 
-<img width="970" alt="Capture d’écran 2019-10-19 à 18 40 23" src="https://user-images.githubusercontent.com/1191418/67148444-f07daa00-f29f-11e9-9989-a8f9e4a25d83.png">
+<p><img width="970" alt="Capture d’écran 2019-10-19 à 18 40 23" src="https://user-images.githubusercontent.com/1191418/67148444-f07daa00-f29f-11e9-9989-a8f9e4a25d83.png"></p>
 
 Voilà les principaux éléments qui permette de composer des textes dans l'automotron, mais Il existe [d'autres types de blocs](details-des-blocs)
 
