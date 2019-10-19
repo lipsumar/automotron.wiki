@@ -90,4 +90,90 @@ todo
 
 ### Accords entre conteneurs
 
-todo
+En français il est rapidement nécessaire de pouvoir accorder des éléments de phrase entre eux. Par exemple la générateur suivant peut produire des phrases incorrectes:
+
+<p><img width="832" alt="Capture d’écran 2019-10-19 à 23 50 07" src="https://user-images.githubusercontent.com/1191418/67151791-32701580-f2cb-11e9-8092-da1eae917680.png"></p>
+
+> J'ai une chiens
+
+> J'ai deux balle
+
+L'automotron permet d'indiquer les conteneurs à accorder entre eux en genre et en nombre, mais il faut d'abord indiquer l'accord de chaque mot. 
+
+Le mot "chien" est **m**asculin **s**ingulier, noté `(ms)`. Il se note comme ceci: `chien(ms)`. Appliqué cet exemple cela donne:
+
+```
+balle(fs)
+chiens(mp)
+éléphant(ms)
+```
+Certains mots ne possèdent pas un accord précis en genre ou en nombre, comme "deux" ou "trois" - ils s'écrivent de la même manière au masculin ou féminin. Au lieu de les marquer `m` ou `f` ont peut utiliser `*`:
+
+```
+une(fs)
+deux(*p)
+trois(*p)
+```
+
+`(*p)` signifie "n'importe quel genre, pluriel".
+
+Les conteneurs doivent maintenant être connectés entre eux via les prises d'accord:
+
+<p><img width="797" alt="Capture d’écran 2019-10-19 à 23 59 54" src="https://user-images.githubusercontent.com/1191418/67151874-91825a00-f2cc-11e9-8eee-8782641450ec.png"></p>
+
+La connection est faite à partir conteneur qui doit s'accorder (à droite) avec l'autre (à gauche). Elle signifie "s'accorde avec". 
+
+L'automotron va faire ses choix dans l'ordre de la phrase: 
+
+1. choisir entre "une", "deux" ou "trois" - dans ce cas-ci le conteneur ne s'accord avec aucun autre, le choix est donc totalement libre. Par exemple le hasard tombe sur "une";
+2. choisir entre "balle", "chiens" ou "éléphant" - dans ce cas-ci le conteneur s'accorde avec un autre. Puisque le conteneur connecté via la prise d'accord contient "une" (féminin singulier), alors les choix possibles ne sont plus que "balle". 
+
+Notons que dans cet exemple il est désormais impossible que le mot "éléphant" soit sélectionné, puisque le conteneur avec lequel il s'accorde ne contiendra jamais un mot marqué `(ms)`. On peut donc l'ajouter:
+
+<p><img width="778" alt="Capture d’écran 2019-10-20 à 00 10 09" src="https://user-images.githubusercontent.com/1191418/67151934-fee2ba80-f2cd-11e9-973a-ff7bd98fc6e1.png"></p>
+
+#### Notation des accords
+
+La notation la plus simple est celle expliquée plus haut: à la suite du mot se trouve 2 lettres entre parenthèse qui qualifient le genre et le nombre, dans cet ordre: 
+
+- La première lettre est soit un `m` (masculin) ou un `f` (féminin). 
+- La deuxième est soit un `s` (singulier) ou un `p` (pluriel).
+
+Exemples: `chien(ms)` - `montres(fp)`
+
+Si le mot s'écrit de la même manière au masculin/féminin ou au singulier/pluriel, un `*` peut être utilisé:
+
+Exemples: `deux(*p)` - `quelques(*p)` - `repas(m*)`
+
+Une autre notation est possible pour donner plusieurs possibilités d'un seul coup, par exemple "chien" et "chienne"
+
+`[chien, chienne](s)`
+
+La parenthèse décrit cette fois 2 mots, l'un au masculin l'autre au pluriel, il n'est donc pas nécessaire de préciser le genre, seulement le nombre. 
+
+Dans cette notation, le premier mot est toujours au masculin, le deuxième au féminin. Il est aussi possible de donner le singulier et le pluriel d'un coup:
+
+`[chien, chiens](m)`
+
+Puisque cette fois ci les deux mots sont au singulier et pluriel, il n'est nécessaire de renseigner que le genre entre parenthèse. Dans cette notation, le premier mot est toujours au singulier, le deuxième au pluriel.
+
+Il est aussi possible de donner les 4 versions d'un coup:
+
+`[chien, chienne, chiens, chiennes]`
+
+L'ordre est alors: masculin singulier, féminin singulier, masculin pluriel, féminin pluriel.
+
+Toutes ces notations peuvent être utilisées simultanément.
+
+Exemple:
+
+<p><img width="798" alt="Capture d’écran 2019-10-20 à 00 26 35" src="https://user-images.githubusercontent.com/1191418/67152082-4e29ea80-f2d0-11e9-8f5f-e7e0b26e974a.png"></p>
+
+
+
+
+
+
+
+
+
