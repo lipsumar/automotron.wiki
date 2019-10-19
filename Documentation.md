@@ -46,7 +46,7 @@ Un générateur peut alimenter plusieurs conteneurs:
 
 <p><img width="970" alt="Capture d’écran 2019-10-19 à 18 40 23" src="https://user-images.githubusercontent.com/1191418/67148444-f07daa00-f29f-11e9-9989-a8f9e4a25d83.png"></p>
 
-Voilà les principaux éléments qui permette de composer des textes dans l'automotron, mais Il existe [d'autres types de blocs](#details-des-blocs)
+Voilà les principaux éléments qui permette de composer des textes dans l'automotron. Il existe [d'autres types de blocs](#details-des-blocs)
 
 
 ### Comment créer un nouveau générateur
@@ -61,17 +61,32 @@ N'oubliez pas de sauver votre graph avec le bouton "save" en haut à gauche.
 Pour plus de détails sur l'éditeur, voir [Utilisation de l'éditeur](#utilisation-de-l-editeur)
 
 ### Utilisation de l'éditeur
-- comment créer des conteneurs
-- comment éditer des contenurs
-- comment lier des conteneurs
-- trick: créer un conteneur lié
-- zoom/déplacement
-- sélectionner des blocs
-- copier/coller
+
+#### Créer un conteneur
+Pour créer un nouveau conteneur, il suffit de double cliquer sur une partie vide de l'éditeur.
+
+#### Editer un conteneur
+Pour modifier la valeur d'un conteneur, il suffit de double cliquer dessus. Une zone de texte s'ouvre alors et permet de modifier le texte. Pour valider, vous pouvez faire `ctrl`+`Enter` ou cliquer à l'extérieur de la zone de texte.
+
+#### Connecter des conteneurs
+Pour connecter des conteneurs entre eux, cliquez sur la prise de sortie (à droite), puis sans relacher la souris, allez jusqu'à une prise d'entrée et relâchez la souris.
+
+Si vous relâchez la souris sans vous trouver sur une prise d'entrée, un nouveau conteneur est créé, déjà connecté au précédent.
+
+#### zoom/déplacement
+Le déplacement dans l'éditeur se fait comme dans une Google Map: glisser/deposer pour déplacer et scroll pour zoomer.
+
+#### sélectionner des blocs
+Un simple clic sur un bloc permet de le sélectionner. Pour ajouter un autre bloc à la sélection, maintenez la touche `Majuscule` enfoncée et cliquez sur un autre bloc.
+
+Il est aussi possible de sélectionner plusieurs blocs d'un coup en dessinant une zone: maintenez `Majuscule` enfoncée puis dessinez une zone avec un glisser/déposer.
+
+#### copier/coller
+Une fois un ou plusieurs blocs sélectionnés, il est possible de les copier avec `ctrl`+`C`, puis de les coller avec `ctrl`+`V`.
 
 ### Détail des blocs
 
-Les blocs les plus basiques sont les conteneurs. Un conteneur peut contenir un mot ou un morceau de phrase. Les conteneurs peuvent-être reliés entre eux pour former des phrases.
+todo
 
 ### Accords entre conteneurs
 
