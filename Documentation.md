@@ -1,3 +1,10 @@
+* [Qu'est-ce que c'est ?](#quest-ce-que-cest-)
+* [Comment ça marche ?](#comment-%C3%A7a-marche-)
+* [Comment créer un nouveau générateur](#comment-cr%C3%A9er-un-nouveau-g%C3%A9n%C3%A9rateur)
+* [Utilisation de l'éditeur](#utilisation-de-l%C3%A9diteur)
+* [Accords entre conteneurs](#accords-entre-conteneurs)
+* [Détail des blocs](blocs)
+
 ## Qu'est-ce que c'est ?
 
 L'automotron est un éditeur visuel qui permet de créer des générateurs de texte.
@@ -49,7 +56,7 @@ Un générateur peut alimenter plusieurs conteneurs:
 Voilà les principaux éléments qui permette de composer des textes dans l'automotron. Il existe [d'autres types de blocs](#details-des-blocs)
 
 
-### Comment créer un nouveau générateur
+## Comment créer un nouveau générateur
 
 1. Rendez vous sur http://automotron.lipsumar.io
 2. Connectez vous (Login) ou créez un compte si vous n'en avez pas encore
@@ -60,35 +67,34 @@ N'oubliez pas de sauver votre graph avec le bouton "save" en haut à gauche.
 
 Pour plus de détails sur l'éditeur, voir [Utilisation de l'éditeur](#utilisation-de-l-editeur)
 
-### Utilisation de l'éditeur
+## Utilisation de l'éditeur
 
-#### Créer un conteneur
+### Créer un conteneur
 Pour créer un nouveau conteneur, il suffit de double cliquer sur une partie vide de l'éditeur.
 
-#### Editer un conteneur
+### Editer un conteneur
 Pour modifier la valeur d'un conteneur, il suffit de double cliquer dessus. Une zone de texte s'ouvre alors et permet de modifier le texte. Pour valider, vous pouvez faire `ctrl`+`Enter` ou cliquer à l'extérieur de la zone de texte.
 
-#### Connecter des conteneurs
+### Connecter des conteneurs
 Pour connecter des conteneurs entre eux, cliquez sur la prise de sortie (à droite), puis sans relacher la souris, allez jusqu'à une prise d'entrée et relâchez la souris.
 
 Si vous relâchez la souris sans vous trouver sur une prise d'entrée, un nouveau conteneur est créé, déjà connecté au précédent.
 
-#### zoom/déplacement
+Pour supprimer un connecteur il suffit de double cliquer dessus.
+
+### zoom/déplacement
 Le déplacement dans l'éditeur se fait comme dans une Google Map: glisser/deposer pour déplacer et scroll pour zoomer.
 
-#### sélectionner des blocs
+### sélectionner des blocs
 Un simple clic sur un bloc permet de le sélectionner. Pour ajouter un autre bloc à la sélection, maintenez la touche `Majuscule` enfoncée et cliquez sur un autre bloc.
 
 Il est aussi possible de sélectionner plusieurs blocs d'un coup en dessinant une zone: maintenez `Majuscule` enfoncée puis dessinez une zone avec un glisser/déposer.
 
-#### copier/coller
+### copier/coller
 Une fois un ou plusieurs blocs sélectionnés, il est possible de les copier avec `ctrl`+`C`, puis de les coller avec `ctrl`+`V`.
 
-### Détail des blocs
 
-todo
-
-### Accords entre conteneurs
+## Accords entre conteneurs
 
 En français il est rapidement nécessaire de pouvoir accorder des éléments de phrase entre eux. Par exemple la générateur suivant peut produire des phrases incorrectes:
 
