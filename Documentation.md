@@ -1,0 +1,57 @@
+## Qu'est-ce que c'est ?
+
+L'automotron est un éditeur visuel qui permet de créer des générateurs de texte.
+
+## Comment ça marche ?
+
+Le concept principal est de créer des phrases en reliant des blocs les uns aux autres. Voici un exemple très simple:
+
+<img width="825" alt="Capture d’écran 2019-10-19 à 18 00 45" src="https://user-images.githubusercontent.com/1191418/67148013-d2617b00-f29a-11e9-907d-1f7d6142a951.png">
+
+L'exemple ci-dessus est un générateur (ou graph). Lorsqu'il est exécuté dans l'automotron, il produit la phrase
+
+> Un clown saute dans une piscine
+
+Les blocs ci-dessus sont appelés des "conteneurs". Ils contiennent un mot ou un morceau de phrase et peuvent être assemblés pour construire un plus long texte.
+
+Sur les côtés des conteneurs se trouvent des "prises":
+
+<img width="635" alt="Capture d’écran 2019-10-19 à 18 11 34" src="https://user-images.githubusercontent.com/1191418/67148177-b7900600-f29c-11e9-8c41-e3d07f805871.png">
+
+Les prises d'entrée (à gauche) et de sortie (à droite) servent à définir l'ordre des mots de la phrase. Tous les générateurs disposent d'un conteneur de départ (en vert) à partir duquel la phrase commence. Dans l'exemple ci-dessus, la phrase commence au mot "un clown", se poursuit avec "saute", etc... jusqu'au dernier conteneur. Un conteneur non connecté à un autre ne produira aucun texte.
+
+Il est possible de créer plusieurs connections à la sortie d'un conteneur, par exemple:
+
+<img width="839" alt="Capture d’écran 2019-10-19 à 18 23 36" src="https://user-images.githubusercontent.com/1191418/67148230-967be500-f29d-11e9-8a1b-2f5999ca05cd.png">
+
+Ce générateur produira soit
+
+> Un clown saute dans une piscine
+ou
+> Un clown saute dans une bassine
+
+Lorsqu'une prise de sortie est connectée à plusieurs autres conteneurs, le choix de l'un ou l'autre est aléatoire. Il est possible d'en connecter plus que 2.
+
+Pour faire varier la phrase
+
+
+### Comment créer un nouveau générateur
+
+### Utilisation de l'éditeur
+- comment créer des conteneurs
+- comment lier des conteneurs
+- trick: créer un conteneur lié
+- zoom/déplacement
+- sélectionner des blocs
+- copier/coller
+
+### Détail des blocs
+
+Les blocs les plus basiques sont les conteneurs. Un conteneur peut contenir un mot ou un morceau de phrase. Les conteneurs peuvent-être reliés entre eux pour former des phrases.
+
+Voici un exemple très simple:
+
+```Bonjour, --- je m'appelle -- John```
+
+<iframe src="http://automotron.lipsumar.io/graph/KPP84saW"></iframe>
+
