@@ -19,6 +19,8 @@ Sur les côtés des conteneurs se trouvent des "prises":
 <p><img width="635" alt="Capture d’écran 2019-10-19 à 18 11 34" src="https://user-images.githubusercontent.com/1191418/67148177-b7900600-f29c-11e9-8c41-e3d07f805871.png"></p>
 
 - Les prises d'entrée (à gauche) et de sortie (à droite) servent à définir l'ordre des mots de la phrase. Dans l'exemple ci-dessus, la phrase commence au mot "un clown", se poursuit avec "saute", etc... jusqu'au dernier conteneur. Un conteneur non connecté à un autre ne produira aucun texte.
+- En haut se trouve la prise du générateur: il n'est possible de connecter que des générateurs sur cette prise. Un générateur alimentera la valeur du conteneur (exemple dans la suite)
+- Les deux prises du bas servent à accorder les conteneurs entre eux (voir [Accords entre conteneurs](#accords-entre-conteneurs))
 
 
 <p><img width="839" alt="Capture d’écran 2019-10-19 à 18 23 36" src="https://user-images.githubusercontent.com/1191418/67148230-967be500-f29d-11e9-8a1b-2f5999ca05cd.png"></p>
@@ -68,9 +70,6 @@ Pour plus de détails sur l'éditeur, voir [Utilisation de l'éditeur](#utilisat
 
 Les blocs les plus basiques sont les conteneurs. Un conteneur peut contenir un mot ou un morceau de phrase. Les conteneurs peuvent-être reliés entre eux pour former des phrases.
 
-Voici un exemple très simple:
+### Accords entre conteneurs
 
-```Bonjour, --- je m'appelle -- John```
-
-<iframe src="http://automotron.lipsumar.io/graph/KPP84saW"></iframe>
-
+todo
