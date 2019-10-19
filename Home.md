@@ -1,3 +1,3 @@
 Welcome to the automotron wiki!
 
-[Documentation en français](documentation)
+[Documentation en français 🇫🇷](documentation)
