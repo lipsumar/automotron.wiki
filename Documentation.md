@@ -42,8 +42,7 @@ Un générateur peut alimenter plusieurs conteneurs:
 
 <img width="970" alt="Capture d’écran 2019-10-19 à 18 40 23" src="https://user-images.githubusercontent.com/1191418/67148444-f07daa00-f29f-11e9-9989-a8f9e4a25d83.png">
 
-Le dernier type de bloc sont les "opérateurs". Ils permettent de modifier la structure du texte généré, par exemple il est possible d'utiliser l'opérateur "loop" pour répéter des sections:
-
+Voilà les principaux éléments qui permette de composer des textes dans l'automotron, mais Il existe [d'autres types de blocs](details-des-blocs)
 
 
 ### Comment créer un nouveau générateur
