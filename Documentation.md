@@ -18,9 +18,8 @@ Sur les côtés des conteneurs se trouvent des "prises":
 
 <p><img width="635" alt="Capture d’écran 2019-10-19 à 18 11 34" src="https://user-images.githubusercontent.com/1191418/67148177-b7900600-f29c-11e9-8c41-e3d07f805871.png"></p>
 
-Les prises d'entrée (à gauche) et de sortie (à droite) servent à définir l'ordre des mots de la phrase. Tous les générateurs disposent d'un conteneur de départ (en vert) à partir duquel la phrase commence. Dans l'exemple ci-dessus, la phrase commence au mot "un clown", se poursuit avec "saute", etc... jusqu'au dernier conteneur. Un conteneur non connecté à un autre ne produira aucun texte.
+- Les prises d'entrée (à gauche) et de sortie (à droite) servent à définir l'ordre des mots de la phrase. Dans l'exemple ci-dessus, la phrase commence au mot "un clown", se poursuit avec "saute", etc... jusqu'au dernier conteneur. Un conteneur non connecté à un autre ne produira aucun texte.
 
-Il est possible de créer plusieurs connections à la sortie d'un conteneur, par exemple:
 
 <p><img width="839" alt="Capture d’écran 2019-10-19 à 18 23 36" src="https://user-images.githubusercontent.com/1191418/67148230-967be500-f29d-11e9-8a1b-2f5999ca05cd.png"></p>
 
@@ -42,10 +41,19 @@ Un générateur peut alimenter plusieurs conteneurs:
 
 <p><img width="970" alt="Capture d’écran 2019-10-19 à 18 40 23" src="https://user-images.githubusercontent.com/1191418/67148444-f07daa00-f29f-11e9-9989-a8f9e4a25d83.png"></p>
 
-Voilà les principaux éléments qui permette de composer des textes dans l'automotron, mais Il existe [d'autres types de blocs](details-des-blocs)
+Voilà les principaux éléments qui permette de composer des textes dans l'automotron, mais Il existe [d'autres types de blocs](#details-des-blocs)
 
 
 ### Comment créer un nouveau générateur
+
+1. Rendez vous sur http://automotron.lipsumar.io
+2. Connectez vous (Login) ou créez un compte si vous n'en avez pas encore
+3. Cliquez sur le bouton "New generator"
+4. Un nouveau graph s'ouvre alors, il contient le conteneur de départ (en vert) 
+
+N'oubliez pas de sauver votre graph avec le bouton "save" en haut à gauche. 
+
+Pour plus de détails sur l'éditeur, voir [Utilisation de l'éditeur](#utilisation-de-l-editeur)
 
 ### Utilisation de l'éditeur
 - comment créer des conteneurs
