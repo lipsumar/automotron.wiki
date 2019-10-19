@@ -1,5 +1,16 @@
 # Détails des blocs
 
+* [Conteneur](#conteneur)
+* [Générateurs](#generateurs)
+  * [list](#generateur-list)
+  * [macro](#generateur-macro)
+  * [proxy](#generateur-proxy)
+* [Opérateurs](#operateurs)
+  * [split](#operateur-split)
+  * [loop](#operateur-loop)
+  * [tag](#operateur-tag)
+  * [logic](#operateur-logic)
+
 ## Conteneur
 
 <p><img width="750" alt="Capture d’écran 2019-10-20 à 00 37 29" src="https://user-images.githubusercontent.com/1191418/67152200-d6f55600-f2d1-11e9-8960-d93f0003b6b6.png"></p>
