@@ -1,15 +1,15 @@
 # Détails des blocs
 
 * [Conteneur](#conteneur)
-* [Générateurs](#generateurs)
-  * [list](#generateur-list)
-  * [macro](#generateur-macro)
-  * [proxy](#generateur-proxy)
-* [Opérateurs](#operateurs)
-  * [split](#operateur-split)
-  * [loop](#operateur-loop)
-  * [tag](#operateur-tag)
-  * [logic](#operateur-logic)
+* [Générateurs](#générateurs)
+  * [list](#générateur-list)
+  * [macro](#générateur-macro)
+  * [proxy](#générateur-proxy)
+* [Opérateurs](#opérateurs)
+  * [split](#opérateur-split)
+  * [loop](#opérateur-loop)
+  * [tag](#opérateur-tag)
+  * [logic](#opérateur-logic)
 
 ## Conteneur
 
