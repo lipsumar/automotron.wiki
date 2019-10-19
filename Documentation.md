@@ -29,7 +29,9 @@ Les conteneurs peuvent être connectés à plusieurs autres, comme ceci:
 Ce générateur produira soit
 
 > Un clown saute dans une piscine
+
 ou
+
 > Un clown saute dans une bassine
 
 Lorsqu'une prise de sortie est connectée à plusieurs autres conteneurs, le choix de l'un ou l'autre est aléatoire. Il est possible d'en connecter plus que 2.
