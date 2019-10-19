@@ -32,13 +32,25 @@ ou
 
 Lorsqu'une prise de sortie est connectée à plusieurs autres conteneurs, le choix de l'un ou l'autre est aléatoire. Il est possible d'en connecter plus que 2.
 
-Pour faire varier la phrase
+Pour faire varier la phrase, il est aussi possible d'utiliser des générateurs. Un générateur est un autre type de bloc, qui se connecte aux conteneurs par le dessus. Voici un exemple avec un générateur de type "list":
+
+<img width="912" alt="Capture d’écran 2019-10-19 à 18 35 07" src="https://user-images.githubusercontent.com/1191418/67148360-32f2b700-f29f-11e9-944a-7339e4a7afa4.png">
+
+Lorsqu'un conteneur est connecté à un générateur, il ne dispose plus de contenu car ce contenu sera alimenté par le générateur. Le générateur "list" produira un mot au hasard dans la liste.
+
+Un générateur peut alimenter plusieurs conteneurs:
+
+<img width="970" alt="Capture d’écran 2019-10-19 à 18 40 23" src="https://user-images.githubusercontent.com/1191418/67148444-f07daa00-f29f-11e9-9989-a8f9e4a25d83.png">
+
+Le dernier type de bloc sont les "opérateurs". Ils permettent de modifier la structure du texte généré, par exemple il est possible d'utiliser l'opérateur "loop" pour répéter des sections:
+
 
 
 ### Comment créer un nouveau générateur
 
 ### Utilisation de l'éditeur
 - comment créer des conteneurs
+- comment éditer des contenurs
 - comment lier des conteneurs
 - trick: créer un conteneur lié
 - zoom/déplacement
