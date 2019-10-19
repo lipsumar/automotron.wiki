@@ -12,7 +12,7 @@ L'exemple ci-dessus est un générateur (ou graph). Lorsqu'il est exécuté dans
 
 > Un clown saute dans une piscine
 
-Les blocs ci-dessus sont appelés des "conteneurs". Ils contiennent un mot ou un morceau de phrase et peuvent être assemblés pour construire un plus long texte.
+Les blocs ci-dessus sont appelés des "conteneurs". Ils contiennent un mot ou un morceau de phrase et peuvent être assemblés pour construire un texte plus long.
 
 Sur les côtés des conteneurs se trouvent des "prises":
 
@@ -22,6 +22,7 @@ Sur les côtés des conteneurs se trouvent des "prises":
 - En haut se trouve la prise du générateur: il n'est possible de connecter que des générateurs sur cette prise. Un générateur alimentera la valeur du conteneur (exemple dans la suite)
 - Les deux prises du bas servent à accorder les conteneurs entre eux (voir [Accords entre conteneurs](#accords-entre-conteneurs))
 
+Les conteneurs peuvent être connectés à plusieurs autres, comme ceci:
 
 <p><img width="839" alt="Capture d’écran 2019-10-19 à 18 23 36" src="https://user-images.githubusercontent.com/1191418/67148230-967be500-f29d-11e9-8a1b-2f5999ca05cd.png"></p>
 
