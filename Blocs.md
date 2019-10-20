@@ -79,8 +79,16 @@ L'operateur loop permet de répéter une suite de conteneurs un certain nombre d
 
 > J'ai acheté du beurre hors tva , du jambon à moitié prix , des crèpes à moitié prix , du jambon en plastique , et c'est tout
 
-### Opérateur "tag"
-todo
+### Les opérateur "tag" et "logic"
 
-### Opérateur "logic"
-todo
+Ces blocs sont expérimentaux et permettent de passer par javascript pour plus de contrôle. 
+
+Un tag ne produit aucun texte, il sert simplement à ajouter une information dans la séquence produite par l'automotron. Les tags peuvent ensuite être lus par un opérateur "logic":
+
+<p><img width="1114" alt="Capture d’écran 2019-10-20 à 22 06 31" src="https://user-images.githubusercontent.com/1191418/67165490-e9c96280-f385-11e9-9c3f-9f67a2a788a3.png"></p>
+
+Le code de l'opérateur "logic" est le code d'une fonction. Cette fonction doit retourner une String. Cette String est utilisée pour choisir le prochain chemin à suivre.
+
+La seule fonction disponible permet de lire le dernier tag ajouté à la séquence: `lastTag()`
+
+
