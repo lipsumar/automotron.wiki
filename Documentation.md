@@ -175,8 +175,9 @@ Exemple:
 
 <p><img width="798" alt="Capture d’écran 2019-10-20 à 00 26 35" src="https://user-images.githubusercontent.com/1191418/67152082-4e29ea80-f2d0-11e9-8f5f-e7e0b26e974a.png"></p>
 
+## Détail des blocs
 
-
+Voir la page [Détail des blocs](blocs).
 
 
 
