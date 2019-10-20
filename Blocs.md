@@ -61,7 +61,7 @@ Lorsque plusieurs conteneurs sont connectés à la suite d'un autre, comme ceci:
 
 <p><img width="788" alt="Capture d’écran 2019-10-20 à 21 47 04" src="https://user-images.githubusercontent.com/1191418/67165245-2c3d7000-f383-11e9-9326-74fee7e24b9c.png"></p>
 
-alors le choix de la route à prendre est aléatoire: il y a autant de chance que ce soit l'une au l'autre. 
+alors le choix de la route à prendre est aléatoire: il y a autant de chance que ce soit l'une ou l'autre. 
 
 L'opérateur "split" peut aussi être utilisé et aura le même résultat:
 
