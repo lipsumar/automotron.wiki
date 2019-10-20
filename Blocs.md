@@ -42,7 +42,15 @@ Il est possible que ce générateur renvoie la même valeur deux fois de suite, 
 Une macro permet de réutiliser un ensemble de conteneurs plusieurs fois dans la même phrase. Lorsqu'une macro doit renvoyer une valeur, elle exécute les conteneurs qui sont connectés à sa droite. Le résultat sera différent à chaque fois si les conteneurs connectés le permettent.
 
 ### Générateur "proxy"
-todo
+<p><img width="1115" alt="Capture d’écran 2019-10-20 à 21 39 05" src="https://user-images.githubusercontent.com/1191418/67165166-111e3080-f382-11e9-82ec-4e147939633e.png"></p>
+
+Un proxy fonctionne comme une [macro](#générateur-macro) mais il n'exécutera les conteneurs qu'une seule fois puis renverra toujours la même chose. L'exemple ci-dessus renverra par exemple:
+
+> Un superbe tigre et un superbe tigre
+
+> Un beau chien et un beau chien
+
+> Un grand chat et un grand chat
 
 ### Opérateur "split"
 todo
