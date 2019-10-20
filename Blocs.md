@@ -87,8 +87,8 @@ Un tag ne produit aucun texte, il sert simplement à ajouter une information dan
 
 <p><img width="1114" alt="Capture d’écran 2019-10-20 à 22 06 31" src="https://user-images.githubusercontent.com/1191418/67165490-e9c96280-f385-11e9-9c3f-9f67a2a788a3.png"></p>
 
-Le code de l'opérateur "logic" est le code d'une fonction. Cette fonction doit retourner une String. Cette String est utilisée pour choisir le prochain chemin à suivre.
+Le code de l'opérateur "logic" est le corps d'une fonction javascript. Cette fonction doit retourner une String. Cette String doit correspondre à un tag suivant directement le bloc "logic". Le chemin de ce tag sera alors choisi pour poursuivre le texte.
 
-La seule fonction disponible permet de lire le dernier tag ajouté à la séquence: `lastTag()`
+La seule fonction disponible pour l'instant permet de lire le dernier tag ajouté à la séquence: `lastTag()`
 
 
