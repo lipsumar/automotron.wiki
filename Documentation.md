@@ -53,7 +53,7 @@ Un générateur peut alimenter plusieurs conteneurs:
 
 <p><img width="970" alt="Capture d’écran 2019-10-19 à 18 40 23" src="https://user-images.githubusercontent.com/1191418/67148444-f07daa00-f29f-11e9-9989-a8f9e4a25d83.png"></p>
 
-Voilà les principaux éléments qui permette de composer des textes dans l'automotron. Il existe [d'autres types de blocs](#blocs)
+Voilà les principaux éléments qui permette de composer des textes dans l'automotron. Il existe [d'autres types de blocs](blocs)
 
 
 ## Comment créer un nouveau générateur
