@@ -52,11 +52,32 @@ Un proxy fonctionne comme une [macro](#générateur-macro) mais il n'exécutera 
 
 > Un grand chat et un grand chat
 
+## Opérateurs
+
+Les opérateurs ne génère pas de texte, mais permettent de contrôler la manière dont les blocs se suivent. 
+
 ### Opérateur "split"
-todo
+Lorsque plusieurs conteneurs sont connectés à la suite d'un autre, comme ceci:
+
+<p><img width="788" alt="Capture d’écran 2019-10-20 à 21 47 04" src="https://user-images.githubusercontent.com/1191418/67165245-2c3d7000-f383-11e9-9326-74fee7e24b9c.png"></p>
+
+alors le choix de la route à prendre est aléatoire: il y a autant de chance que ce soit l'une au l'autre. 
+
+L'opérateur "split" peut aussi être utilisé et aura le même résultat:
+
+<p><img width="811" alt="Capture d’écran 2019-10-20 à 21 49 54" src="https://user-images.githubusercontent.com/1191418/67165276-92c28e00-f383-11e9-8fa1-9632c1856446.png"></p>
+
+En revanche, il est possible de modifier le pourcentage de chance de choisir l'une ou l'autre route. Ici la route du haut a plus de chance d'être choisie:
+
+<p><img width="789" alt="Capture d’écran 2019-10-20 à 21 52 30" src="https://user-images.githubusercontent.com/1191418/67165321-ef25ad80-f383-11e9-94a3-d9f5fdefb1c1.png"></p>
+
 
 ### Opérateur "loop"
-todo
+L'operateur loop permet de répéter une suite de conteneurs un certain nombre de fois:
+
+<p><img width="989" alt="Capture d’écran 2019-10-20 à 22 01 52" src="https://user-images.githubusercontent.com/1191418/67165451-44ae8a00-f385-11e9-83ce-f0b3acfcc07e.png"></p>
+
+> J'ai acheté du beurre hors tva , du jambon à moitié prix , des crèpes à moitié prix , du jambon en plastique , et c'est tout
 
 ### Opérateur "tag"
 todo
