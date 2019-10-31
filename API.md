@@ -7,17 +7,17 @@ GET /graphs/<id>/run
 This will run the graph and return the generated text (as plain text)
 
 ### Formats
-* **Plain text** (default)
+#### Plain text (default)
   ```
   GET /graphs/<id>/run/json/text
   ```
 
-* **JSON**
+#### JSON
   ```
   GET /graphs/<id>/run/json
   ```
 
-* **HTML**
+#### HTML
   ```
   GET /graphs/<id>/run/html
   ```
