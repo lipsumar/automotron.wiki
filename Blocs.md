@@ -5,7 +5,7 @@
   * [list](#générateur-list)
   * [macro](#générateur-macro)
   * [proxy](#générateur-proxy)
-  * [external graphj](#générateur-external-graph)
+  * [external graph](#générateur-external-graph)
 * [Opérateurs](#opérateurs)
   * [split](#opérateur-split)
   * [loop](#opérateur-loop)
