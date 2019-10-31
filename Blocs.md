@@ -5,6 +5,7 @@
   * [list](#générateur-list)
   * [macro](#générateur-macro)
   * [proxy](#générateur-proxy)
+  * [external graphj](#générateur-external-graph)
 * [Opérateurs](#opérateurs)
   * [split](#opérateur-split)
   * [loop](#opérateur-loop)
@@ -51,6 +52,16 @@ Un proxy fonctionne comme une [macro](#générateur-macro) mais il n'exécutera 
 > Un beau chien et un beau chien
 
 > Un grand chat et un grand chat
+
+### Générateur "external graph"
+<p><img width="796" alt="Capture d’écran 2019-10-31 à 23 09 15" src="https://user-images.githubusercontent.com/1191418/67989556-7bad5700-fc33-11e9-9411-fca5639bfb41.png">
+</p>
+
+Le genérateur "external graph" permet d'inclure un autre graph en utilisant son id (disponible dans l'URL de l'éditeur)
+
+C'est le même effet qu'une macro, mais pour un graph entier. 
+
+Attention, les accords ne seront pas respectés.
 
 ## Opérateurs
 
