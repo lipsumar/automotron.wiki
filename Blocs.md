@@ -9,8 +9,8 @@
 * [Opérateurs](#opérateurs)
   * [split](#opérateur-split)
   * [loop](#opérateur-loop)
-  * [tag](#opérateur-tag)
-  * [logic](#opérateur-logic)
+  * [tag](#les-opérateur-tag-et-logic)
+  * [logic](#les-opérateur-tag-et-logic)
 
 ## Conteneur
 
