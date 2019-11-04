@@ -6,6 +6,8 @@
   * [macro](#générateur-macro)
   * [proxy](#générateur-proxy)
   * [external graph](#générateur-external-graph)
+  * [dynamic list](#générateur-dynamic-list)
+  * [number generator](#générateur-number-generator)
 * [Opérateurs](#opérateurs)
   * [split](#opérateur-split)
   * [loop](#opérateur-loop)
@@ -62,6 +64,31 @@ Le genérateur "external graph" permet d'inclure un autre graph en utilisant son
 C'est le même effet qu'une macro, mais pour un graph entier. 
 
 Attention, les accords ne seront pas respectés.
+
+### Générateur "dynamic list"
+<p><img width="1084" alt="Capture d’écran 2019-11-04 à 22 37 03" src="https://user-images.githubusercontent.com/1191418/68160259-a6f5b600-ff53-11e9-8617-3331e355c6ee.png"></p>
+
+Un générateur "dynamic list" se comporte comme un générateur "list", si ce n'est que son contenu n'est pas fixe. Son contenu est alimenté par d'autres conteneurs.
+
+Lorsqu'un conteneur est connecté par le dessus d'une "dynamic list", il ajoutera une valeur dans celle ci à chaque fois qu'il sera évalué.
+
+L'exemple ci-dessus donne par exemple:
+
+> Soit marc ou jules -> jules
+
+
+### Générateur "number generator"
+<p><img width="876" alt="Capture d’écran 2019-11-04 à 22 25 48" src="https://user-images.githubusercontent.com/1191418/68159442-12d71f00-ff52-11e9-99c3-fc467bff4d0f.png"></p>
+
+Le "number generator" permet d'obtenir des nombres. Par défaut ce générateur renverra le nombre suivant à chaque fois qu'il est appelé.
+
+L'exemple ci-dessus produira:
+
+> Liste 1 ... 2 ... 3 ... 4 ... Fin
+
+Il peut aussi produire une valeur aléatoire. Pour cela il suffit de l'éditer et donner la valeur `random(1, 10)` pour générer des nombres entre 1 et 10 par exemple.
+
+
 
 ## Opérateurs
 
